@@ -8,7 +8,7 @@ The easiest way is to copy gds.py where ever you want. You shouldn't change this
 
 `#!/usr/bin/python`
 `import gds`
-``
+
 `g=gds.GDSII('gdsdata.gds')`
 `g.newLib("test")`
 `g.newStr("MyFirstStructure-1rect")`

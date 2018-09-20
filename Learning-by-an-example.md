@@ -5,6 +5,7 @@ from libgds import gds
 import numpy as np
 import matplotlib.pyplot as plt
 %matplotlib inline
+```
 
 ## Create custom fonctions
 Special shapes can be created by parametric functions. Here is a small example for smileys
@@ -77,6 +78,7 @@ def RandomSmiley(g, Disks, size, seed=None, safety=500, dosefactor=1):
             g.uvRotate(np.random.randint(360)) # Randomly rotate the smiley
             smiley(g, (0, 0), r, dosefactor=dosefactor) # Draw the smiley at uv=(0,0)
             g.uvRestore() # restore uv-system to remove shift and rotation
+```
 
 ## Creating the GDS data
 
@@ -100,5 +102,6 @@ g.newStr('Smileys', ax=ax2)
 RandomSmiley(g, {10000:2, 5000:10, 2000:20}, size, 1)
 g.addFrame(0, 0, size, size, dose=10)
 g.endStr()
+```
 
 ![](https://github.com/scholi/libgds/raw/master/doc/example.png)
